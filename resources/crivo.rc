@@ -1,0 +1,8 @@
+#include "resource.h"
+
+1                    24     "app.manifest"
+IDI_CRIVO_ICON       ICON   "crivo.ico"
+IDR_PNG_MARK         RCDATA "assets/crivo_mark.png"
+IDR_PNG_HERO         RCDATA "assets/hero_overview.png"
+IDR_PNG_XRAY_DROP    RCDATA "assets/xray_drop_art.png"
+IDR_PNG_VAULT_EMPTY  RCDATA "assets/quarantine_vault_art.png"
